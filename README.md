@@ -9,7 +9,11 @@ I'm a student at **The University of Danang – University of Science and Techno
 
 I'm especially interested in the decisions behind an application: how data flows, where complexity belongs, and what happens beyond the happy path.
 
-<img src="./assets/system-telemetry.svg" alt="System Telemetry" width="100%" />
+<!-- <img src="./assets/system-telemetry.svg" alt="System Telemetry" width="100%" /> -->
+
+<p align="center">
+  <img src="assets/banner.gif" width=1024>
+</p>
 
 [Email](mailto:phuquydam06@gmail.com) · [GitHub](https://github.com/DamPhuQuy)
 
